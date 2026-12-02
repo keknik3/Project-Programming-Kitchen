@@ -24,7 +24,7 @@ ASSETS = {
     "potato_chopped": (0, 112, 48, 16, 16),
     "chorizo_chopped": (0, 128, 48, 16, 16),
 
-    "floor_tiles": (0, 0, 64, 16, 16)
+    "floor_tiles": (0, 0, 64, 16, 16),
     "wall": (0, 16, 64, 16, 16),
     "workstation": (0, 32, 64, 16, 16),
     "swap_station": (0, 48, 64, 16, 16),
