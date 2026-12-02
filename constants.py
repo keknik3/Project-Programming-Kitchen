@@ -40,3 +40,11 @@ ASSETS = {
     "plates": (0, 160, 64, 16, 16),
     "plate_return": (0, 176, 64, 16, 16),
 }
+
+# add recipes???
+
+# add an order class
+
+# for time take a look into pyxel documentation!!!
+
+#
