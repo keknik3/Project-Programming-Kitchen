@@ -28,7 +28,7 @@ ASSETS = {
     "floor": (0, 0, 64, 16, 16),
     "wall": (0, 16, 64, 16, 16),
     "ws": (0, 32, 64, 16, 16),
-    "swap_station": (0, 48, 64, 16, 16),
+    "pass": (0, 48, 64, 16, 16),
     "garbage": (0, 64, 64, 16, 16),
     "sink": (0, 80, 64, 16, 16),
     "chopping_board": (0, 96, 64, 16, 16),
@@ -42,6 +42,16 @@ ASSETS = {
 }
 
 KITCHEN = [
+    "onion_ws", "egg_ws", "chorizo_ws", "ws", "board", "ws", "blender", "ws", "ws", "ws", "ws", "serve"
+    "floor" * 12,
+    "floor" * 12,
+    "floor" * 12,
+    "wall", "pass", "wall", "pass", "wall", "bin", "wall", "pass", "wall", "sink", "pass", "wall"
+    "floor" * 12,
+    "floor" * 12,
+    "floor" * 12,
+    "tomato_ws", "potato_ws", "ws", "ws", "ws", "board", "ws", "pan", "plate_return", "ws", "ws"
+
 ]
 
 # add recipes???
